@@ -1,0 +1,92 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Orbitron:wght@400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.title {
+  color: white;
+  background-color: rgb(50, 50, 50);
+  height: 10vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-bottom: 4px solid aquamarine;
+  font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+}
+
+main {
+  height: 40vh;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  justify-content: center;
+  align-items: center;
+  background-color: black;
+}
+
+/*.clock-wrapper{
+  min-width: 400px;
+
+}*/
+
+#clock {
+  font-family: "Orbitron", sans-serif;
+  font-size: 60px;
+  color: white;
+}
+
+#date {
+  font-family: "Orbitron", sans-serif;
+  font-size: 20px;
+  color: white;
+  text-align: center;
+  margin-top: 20px;
+}
+
+.alarms-wrapper {
+  display: flex;
+  flex-direction: column;
+  height: 50vh;
+  background-color: gray;
+  display: flex;
+  gap: 30px;
+  align-items: center;
+  padding-top: 30px;
+}
+
+.alarms-wrapper h2 {
+  color: white;
+  font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+}
+
+#alarms-list {
+  color: white;
+  font-size: 25px;
+  font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+  list-style: none;
+  gap: 20px;
+}
+
+#alarm-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+button {
+  padding: 5px 10px;
+  font-size: medium;
+  background-color: aquamarine;
+  border-radius: 10px;
+}
+
+input {
+  padding-left: 17px;
+  font-size: large;
+}
